@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ⭐ START PAGE -->
+<div id="start-screen" class="screen">
+
+  <h1 class="title">🧠 Quiz Master Pro</h1>
+  <p class="subtitle">Interactive learning quiz with timer & scoring system</p>
+
+  <div class="info-box">
+
+    <div class="card">
+      <h3>📌 Rules</h3>
+      <ul>
+        <li>Each question has 10 seconds</li>
+        <li>Only one correct answer</li>
+        <li>No negative marking</li>
+        <li>Answer before time ends</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🎯 Instructions</h3>
+      <ul>
+        <li>Click start to begin</li>
+        <li>Read questions carefully</li>
+        <li>Track your progress</li>
+        <li>See result at end</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>⭐ Features</h3>
+      <ul>
+        <li>Timer system</li>
+        <li>Progress bar</li>
+        <li>Instant feedback</li>
+        <li>Score calculation</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <button onclick="startQuiz()" class="start-btn">🚀 Start Quiz</button>
+
+</div>
+
+<!-- ⭐ QUIZ PAGE -->
+<div id="quiz-screen" class="screen hide">
+
+  <div class="quiz-box">
+
+    <div class="top">
+      <div id="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+      <div id="timer">⏱ 10</div>
+    </div>
+
+    <h2 id="question"></h2>
+
+    <div id="options"></div>
+
+    <button id="next-btn">Next ➜</button>
+
+  </div>
+
+</div>
+
+<!-- ⭐ RESULT PAGE -->
+<div id="result-screen" class="screen hide">
+
+  <h1>🎉 Quiz Completed</h1>
+  <p id="score"></p>
+
+  <button onclick="restartQuiz()" class="start-btn">🔁 Restart</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
